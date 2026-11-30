@@ -878,7 +878,7 @@ document.addEventListener('keydown',function(e){if(v.hidden)return;if(e.key==='E
 (function(){
 if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
 var C='.sk-c,.cx,.ab-cards>*,.cn-r',
-R='.hero>div:first-child>*,.visual,.ticker,.ab-left>*,.about .ab-grid>div:nth-child(2)>:not(.ab-cards),.tlsec>small,.tlsec>h3,.tlsec>.sub,.tabs,.tl,.pj-h,.pj-tabs,.pj-g,.ph,.cx-h,.cn-box';
+R='.hero>div:first-child>*,.visual,.ticker,.ab-left>*,.about .ab-grid>div:nth-child(2)>:not(.ab-cards),.tlsec>small,.tlsec>h3,.tlsec>.sub,.tabs,.tl,.pj-h,.pj-tabs,.ph,.cx-h,.cn-box';
 var list=[];
 function add(q,cls){[].forEach.call(document.querySelectorAll(q),function(e){if(e.classList.contains('rv')||e.classList.contains('rv-c'))return;e.classList.add(cls);list.push(e);});}
 add(C,'rv-c');add(R,'rv');
@@ -888,7 +888,7 @@ document.documentElement.classList.add('rv-on');
 var io=new IntersectionObserver(function(es){es.forEach(function(en){
 if(!en.isIntersecting)return;var e=en.target;io.unobserve(e);e.classList.add('in');
 setTimeout(function(){e.classList.remove('rv','rv-c','in');e.style.removeProperty('--rd');},1100);
-});},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+});},{threshold:.01,rootMargin:'0px 0px -6% 0px'});
 list.forEach(function(e){io.observe(e);});
 })();
 </script>
